@@ -1,0 +1,64 @@
+name: job_scam_detector
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core packages
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  path_provider: ^2.1.4
+  intl: ^0.19.0
+
+  # File and image handling
+  image_picker: ^1.1.2
+  file_picker: ^8.1.2
+  flutter_native_html_to_pdf: ^3.1.1
+
+  # Text to Speech
+  flutter_tts: ^3.8.5
+
+  # PDF generation and printing
+  pdf: ^3.11.1
+  printing: ^5.13.3
+
+  # Screenshot OCR
+  google_mlkit_text_recognition: ^0.16.0
+
+  # Live QR Scanner
+  mobile_scanner: ^7.5.0
+
+  # PDF text extraction
+  syncfusion_flutter_pdf: 33.2.13
+
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+# Resolve image and archive dependency compatibility
+dependency_overrides:
+  archive: ^4.7.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/app_logo.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_logo.png"
+  adaptive_icon_background: "#0F172A"
+  adaptive_icon_foreground: "assets/images/app_logo.png"
